@@ -1,0 +1,568 @@
+{
+  "title": "Plan",
+  "viewport": {
+    "x": -153.00048828124972,
+    "y": 160.00001525878906,
+    "zoom": 1
+  },
+  "cards": [
+    {
+      "id": "c_nrmk08u0mu1yyvlw",
+      "type": "todo",
+      "x": 1335.2595893012153,
+      "y": -70.29623752170141,
+      "w": 240,
+      "h": 821,
+      "text": "",
+      "meta": {
+        "title": "每日执行底层框架",
+        "items": [
+          {
+            "text": "理性，创生与湮灭规则，创造与牺牲",
+            "done": false,
+            "mission": false
+          },
+          {
+            "text": "想象世界和真实世界要相互反馈",
+            "done": false,
+            "mission": false
+          },
+          {
+            "text": "从结果倒推",
+            "done": false,
+            "mission": false
+          },
+          {
+            "text": "建立快速实现目标，解决现有问题，一切尽在掌控的信心",
+            "done": false
+          },
+          {
+            "text": "批量流水线解决问题",
+            "done": false
+          },
+          {
+            "text": "专注，做纯粹、减法的乐趣",
+            "done": false
+          },
+          {
+            "text": "对每个决策进行收益分析",
+            "done": false
+          },
+          {
+            "text": "行动,效率，先完成再优化",
+            "done": false
+          },
+          {
+            "text": "掌控自己，世界大局视角，不要被硬控，一切都是小事，把自己这个游戏玩出乐趣和成就感，掌握行动规则，玩弄规则，破坏规则，建立规则",
+            "done": false
+          },
+          {
+            "text": "趣味，欲望、人性，我现在需要的什么，需要的是点满科技树，科技是第一生产力，有科技就有钱",
+            "done": false
+          },
+          {
+            "text": "借鉴模版，AI解决",
+            "done": false
+          },
+          {
+            "text": "分解任务,细分到不超过5个独立任务，流水线迭代",
+            "done": false
+          }
+        ],
+        "locked": false
+      }
+    },
+    {
+      "id": "c_4ylahka8mu3e9sfe",
+      "type": "todo",
+      "x": 212.6666259765625,
+      "y": -100.00001525878906,
+      "w": 240,
+      "h": 103,
+      "text": "",
+      "meta": {
+        "title": "Evoloop 线程",
+        "items": [
+          {
+            "text": "n8n",
+            "done": false
+          }
+        ],
+        "locked": false
+      }
+    },
+    {
+      "id": "c_zd9suz4rmu3ebqzx",
+      "type": "todo",
+      "x": 1256.1112331814236,
+      "y": -63.81480577256943,
+      "w": 240,
+      "h": 553,
+      "text": "",
+      "meta": {
+        "title": "长远计划",
+        "items": [
+          {
+            "text": "learn Tactical Combat Tutorial",
+            "done": false
+          },
+          {
+            "text": "Transform to C++",
+            "done": false
+          },
+          {
+            "text": "study Open design",
+            "done": false
+          },
+          {
+            "text": "Using DOTS construct PCG",
+            "done": false
+          },
+          {
+            "text": "Using Agent constryct PCG",
+            "done": false
+          },
+          {
+            "text": "Using Comfiui product charactor & cloth",
+            "done": false
+          },
+          {
+            "text": "看Create Endless Platform-Unreal Engine 5 Endless Runner Seeries",
+            "done": false
+          },
+          {
+            "text": "Ace Studio Make Music",
+            "done": false,
+            "mission": false
+          },
+          {
+            "text": "在UE5中制作卡片",
+            "done": false
+          },
+          {
+            "text": "基础工作流-Agent skill",
+            "done": false
+          }
+        ],
+        "locked": false
+      }
+    },
+    {
+      "id": "c_rcplfvy6mu3gpa3c",
+      "type": "todo",
+      "x": 615.6663818359375,
+      "y": -91.00003051757812,
+      "w": 240,
+      "h": 954,
+      "text": "",
+      "meta": {
+        "title": "超零售线程",
+        "items": [
+          {
+            "text": "确定《骑士宇宙-三国》",
+            "done": true,
+            "mission": false
+          },
+          {
+            "text": "写需求文档",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "可扩展资产架构",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "美术资产",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "声音资产",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "玩法",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "音游",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "攻略军师",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "土豪",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "刷子代练",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "确定要在steam上架",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "确定要音游结合",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "确定要数字资产",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "马、",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "骑士宇宙-人类命运共同体",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "全球安全倡议",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "热战",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "冷战",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "恐怖活动",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "制裁经济战",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "全球治理倡议",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "温饱，民族管理，教育，应对天灾",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "全球发展倡议",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "基建、生产、贸易、科技",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "全球文明倡议",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "保护、传承、创新（数字资产）、交流",
+            "done": false,
+            "depth": 2
+          }
+        ],
+        "locked": false
+      }
+    },
+    {
+      "id": "c_tbo9kokcmufq1giw",
+      "type": "board",
+      "x": 1255.7878085049713,
+      "y": 794.4546508789061,
+      "w": 140,
+      "h": 116,
+      "text": "",
+      "meta": {
+        "title": "Sub-board",
+        "sub": {
+          "title": "Sub-board",
+          "viewport": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1
+          },
+          "cards": [],
+          "lines": [],
+          "completedMissions": 0
+        }
+      }
+    },
+    {
+      "id": "c_syf7symemuggih2x",
+      "type": "todo",
+      "x": 938.2123690518465,
+      "y": -97.757695978338,
+      "w": 278.96977095170456,
+      "h": 1786,
+      "text": "",
+      "meta": {
+        "title": "SuperRetail Process",
+        "items": [
+          {
+            "text": "是的",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "地图操作",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "互动",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "左中心：横轴",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "上中心：中轴",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "超零售定义：由世界范围的资源、市场、技术、共同交互生产的生态式零售。",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "收纳整理节点",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "和与合中轴（学了那么多年了，该自己自创武功了）",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "资源to食品-农产工厂",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "辐射中心-超市",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "社区接口-家服",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "聚会纽带（北园春）-聚会空间",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "民族交响乐-赛事活动（越是民族的，越是世界的，民族的就是世界的）",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "北上广深是现代化，新疆才是国内最世界化的城市",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "最丰富的地貌、最丰富的原生在地民族，最典型的民族融合地区",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "少数民族的优势不是遵守纪律，是热情奔放展示自己。",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "众生线程，众人一同生成，生成",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "能源to食品",
+            "done": false,
+            "depth": 0
+          },
+          {
+            "text": "数字资产规则",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "原材料",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "地理标识",
+            "done": false,
+            "depth": 3
+          },
+          {
+            "text": "有机",
+            "done": false,
+            "depth": 3
+          },
+          {
+            "text": "配方",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "餐厅",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "食物原材料虚拟卡",
+            "done": false,
+            "depth": 1,
+            "mission": false
+          },
+          {
+            "text": "小朋友虚拟数字人形象+机器人蒙皮Live",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "活动：博湖钓鱼佬，梨城好朋友：跑火车；天山飞鸡",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "文明保护银行",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "Energy to Food ",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "Super Market",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "Community",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "Platform",
+            "done": false,
+            "depth": 1
+          },
+          {
+            "text": "Classes",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "玩家",
+            "done": false,
+            "depth": 3
+          },
+          {
+            "text": "普通玩家",
+            "done": false,
+            "depth": 4
+          },
+          {
+            "text": "核心（氪金）玩家",
+            "done": false,
+            "depth": 4
+          },
+          {
+            "text": "土豪玩家",
+            "done": false,
+            "depth": 4
+          },
+          {
+            "text": "职业玩家",
+            "done": false,
+            "depth": 4
+          },
+          {
+            "text": "明星玩家",
+            "done": false,
+            "depth": 4
+          },
+          {
+            "text": "职业经理人",
+            "done": false,
+            "depth": 3
+          },
+          {
+            "text": "平台端 | Sys",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "企业端 | Bis",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "消费端 | Cus",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "制造端 | Fac",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "场景端 | Sce",
+            "done": false,
+            "depth": 2
+          },
+          {
+            "text": "政府端 | Gov",
+            "done": false,
+            "depth": 2
+          }
+        ],
+        "manualW": true
+      }
+    }
+  ],
+  "lines": [],
+  "completedMissions": 0,
+  "workflowTemplate": null
+}
